@@ -6,17 +6,13 @@
   <br/><br/>
 
   <!-- Animated Terminal Typing Headline -->
-  <a href="https://ageng-portofolio-v2.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&width=720&lines=Software+Engineer+Intern+%40+PT+Selamat+Jaya+Persada;Backend+%26+Full-Stack+Web+Developer+(Laravel+%C2%B7+Node.js+%C2%B7+Vue+3);Linux+Server%2C+Docker%2C+Nginx+%26+Google+Cloud+Practitioner;B.S.+Informatics+Graduate+(GPA+3.91%2F4.00+%C2%B7+3.5+Years);Bangkit+Academy+2024+Alumnus+(Cloud+Computing)" alt="Typing SVG" />
-  </a>
+  <a href="https://ageng-portofolio-v2.vercel.app/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&width=720&lines=Software+Engineer+Intern+%40+PT+Selamat+Jaya+Persada;Backend+%26+Full-Stack+Web+Developer+(Laravel+%C2%B7+Node.js+%C2%B7+Vue+3);Linux+Server%2C+Docker%2C+Nginx+%26+Google+Cloud+Practitioner;B.S.+Informatics+Graduate+(GPA+3.91%2F4.00+%C2%B7+3.5+Years);Bangkit+Academy+2024+Alumnus+(Cloud+Computing)" alt="Typing SVG" /></a>
 
   <br/>
 
   <!-- Status & Quick Badges -->
   <p align="center">
-    <a href="https://hits.sh/github.com/agengwahid/">
-      <img src="https://hits.sh/github.com/agengwahid.svg?style=flat-square&label=Profile+Views&color=10B981&labelColor=18181B" alt="Profile Views" />
-    </a>
+    <a href="https://hits.sh/github.com/agengwahid/"><img src="https://hits.sh/github.com/agengwahid.svg?style=flat-square&label=Profile+Views&color=10B981&labelColor=18181B" alt="Profile Views" /></a>
     <img src="https://img.shields.io/badge/Status-Open_to_Opportunities-10B981?style=flat-square" alt="Status Badge" />
     <img src="https://img.shields.io/badge/Location-Bengkulu_%7C_Yogyakarta%2C_ID-18181B?style=flat-square&logo=googlemaps&logoColor=10B981" alt="Location Badge" />
     <img src="https://img.shields.io/badge/Education-S.Kom_(GPA_3.91%2F4.00)-18181B?style=flat-square&logo=academia&logoColor=10B981" alt="Education Badge" />
@@ -24,21 +20,11 @@
 
   <!-- Social & Quick Action Badges -->
   <p align="center">
-    <a href="https://ageng-portofolio-v2.vercel.app/" target="_blank">
-      <img src="https://img.shields.io/badge/PORTFOLIO-111827?style=for-the-badge&logo=vercel&logoColor=10B981" alt="Portfolio" />
-    </a>
-    <a href="https://linkedin.com/in/ageng14" target="_blank">
-      <img src="https://img.shields.io/badge/LINKEDIN-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
-    </a>
-    <a href="mailto:agngwahid123@gmail.com">
-      <img src="https://img.shields.io/badge/EMAIL-111827?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
-    </a>
-    <a href="https://ageng-portofolio-v2.vercel.app/cv-en.pdf" target="_blank">
-      <img src="https://img.shields.io/badge/RESUME%20%2F%20CV-111827?style=for-the-badge&logo=googledrive&logoColor=34D399" alt="Resume" />
-    </a>
-    <a href="https://instagram.com/__wahid14" target="_blank">
-      <img src="https://img.shields.io/badge/INSTAGRAM-111827?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" />
-    </a>
+    <a href="https://ageng-portofolio-v2.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-111827?style=for-the-badge&logo=vercel&logoColor=10B981" alt="Portfolio" /></a>
+    <a href="https://linkedin.com/in/ageng14" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
+    <a href="mailto:agngwahid123@gmail.com"><img src="https://img.shields.io/badge/EMAIL-111827?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+    <a href="https://ageng-portofolio-v2.vercel.app/cv-en.pdf" target="_blank"><img src="https://img.shields.io/badge/RESUME%20%2F%20CV-111827?style=for-the-badge&logo=googledrive&logoColor=34D399" alt="Resume" /></a>
+    <a href="https://instagram.com/__wahid14" target="_blank"><img src="https://img.shields.io/badge/INSTAGRAM-111827?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" /></a>
   </p>
 
 </div>
@@ -233,9 +219,9 @@ Currently, I work as a **Software Engineer Intern at PT Selamat Jaya Persada**, 
 ### 📊 GitHub Activity & Insights
 
 <p align="center">
-  <img height="168" src="https://github-readme-stats.vercel.app/api?username=agengwahid&show_icons=true&hide_border=true&bg_color=0d1117&title_color=10b981&icon_color=10b981&text_color=94a3b8" alt="Ageng's GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=agengwahid&show_icons=true&hide_border=true&bg_color=0d1117&title_color=10b981&icon_color=10b981&text_color=94a3b8" alt="Ageng's GitHub Stats" />
   &nbsp;
-  <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=agengwahid&layout=compact&hide_border=true&bg_color=0d1117&title_color=10b981&text_color=94a3b8" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=agengwahid&layout=compact&hide_border=true&bg_color=0d1117&title_color=10b981&text_color=94a3b8" alt="Top Languages" />
 </p>
 
 <p align="center">
@@ -262,17 +248,11 @@ Currently, I work as a **Software Engineer Intern at PT Selamat Jaya Persada**, 
   <p>Open to full-time <b>Backend</b>, <b>Full-Stack</b>, and <b>Cloud / Linux Engineering</b> roles, technical collaborations, or system architecture discussions.</p>
 
   <p align="center">
-    <a href="mailto:agngwahid123@gmail.com">
-      <img src="https://img.shields.io/badge/Say_Hello-agngwahid123%40gmail.com-111827?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Say Hello via Email" />
-    </a>
+    <a href="mailto:agngwahid123@gmail.com"><img src="https://img.shields.io/badge/Say_Hello-agngwahid123%40gmail.com-111827?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Say Hello via Email" /></a>
     &nbsp;
-    <a href="https://linkedin.com/in/ageng14" target="_blank">
-      <img src="https://img.shields.io/badge/Connect_on_LinkedIn-ageng14-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="Connect on LinkedIn" />
-    </a>
+    <a href="https://linkedin.com/in/ageng14" target="_blank"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-ageng14-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="Connect on LinkedIn" /></a>
     &nbsp;
-    <a href="https://ageng-portofolio-v2.vercel.app/" target="_blank">
-      <img src="https://img.shields.io/badge/Visit_Portfolio-ageng--portofolio--v2-111827?style=for-the-badge&logo=vercel&logoColor=10B981" alt="Visit Portfolio" />
-    </a>
+    <a href="https://ageng-portofolio-v2.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Visit_Portfolio-ageng--portofolio--v2-111827?style=for-the-badge&logo=vercel&logoColor=10B981" alt="Visit Portfolio" /></a>
   </p>
 
   <br/>
