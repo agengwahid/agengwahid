@@ -24,7 +24,7 @@
 
   <!-- Social & Quick Action Badges (Cohesive Dark Theme) -->
   <p align="center">
-    <a href="https://porto-ageng.vercel-v2.app/" target="_blank">
+    <a href="https://ageng-portofolio-v2.vercel.app/" target="_blank">
       <img src="https://img.shields.io/badge/PORTFOLIO-111827?style=for-the-badge&logo=vercel&logoColor=10B981" alt="Portfolio" />
     </a>
     <a href="https://linkedin.com/in/ageng14" target="_blank">
@@ -33,7 +33,7 @@
     <a href="mailto:agngwahid123@gmail.com">
       <img src="https://img.shields.io/badge/EMAIL-111827?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
     </a>
-    <a href="https://porto-ageng.vercel-v2.app/cv.pdf" target="_blank">
+    <a href="https://ageng-portofolio-v2.vercel.app/cv.pdf" target="_blank">
       <img src="https://img.shields.io/badge/RESUME%20%2F%20CV-111827?style=for-the-badge&logo=googledrive&logoColor=34D399" alt="Resume" />
     </a>
     <a href="https://instagram.com/__wahid14" target="_blank">
