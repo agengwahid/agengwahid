@@ -32,24 +32,24 @@
   <rect width="850" height="240" rx="14" fill="#0B0F17"/>
   <rect width="850" height="240" rx="14" fill="url(#dot-grid)"/>
   <rect width="850" height="240" rx="14" fill="url(#ambientGlow)"/>
-  
+
   <!-- Outer Border & Glowing Top Border -->
   <rect x="0.5" y="0.5" width="849" height="239" rx="13.5" stroke="#1E293B" stroke-width="1"/>
   <line x1="80" y1="1" x2="770" y2="1" stroke="url(#topBorderGlow)" stroke-width="2"/>
 
-  <!-- Status Pill Badge (Centered with ample breathing room) -->
-  <g id="status-pill" transform="translate(425, 34)">
-    <rect x="-115" y="-13" width="230" height="26" rx="13" fill="#064E3B" fill-opacity="0.4" stroke="#059669" stroke-width="1"/>
-    
+  <!-- Status Pill Badge (Centered with balanced padding) -->
+  <g id="status-pill" transform="translate(425, 36)">
+    <rect x="-122" y="-13" width="244" height="26" rx="13" fill="#064E3B" fill-opacity="0.4" stroke="#059669" stroke-width="1"/>
+
     <!-- Live pulsing indicator dot -->
-    <circle cx="-88" cy="0" r="3.5" fill="#10B981"/>
-    <circle cx="-88" cy="0" r="3.5" fill="#10B981" opacity="0.6">
+    <circle cx="-96" cy="0" r="3.5" fill="#10B981"/>
+    <circle cx="-96" cy="0" r="3.5" fill="#10B981" opacity="0.6">
       <animate attributeName="r" values="3.5;7.5;3.5" dur="2.4s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0.6;0;0.6" dur="2.4s" repeatCount="indefinite"/>
     </circle>
-    
+
     <!-- Status Text -->
-    <text x="-72" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="11" font-weight="600" fill="#34D399" letter-spacing="1">OPEN TO OPPORTUNITIES</text>
+    <text x="-80" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="11" font-weight="600" fill="#34D399" letter-spacing="1">OPEN TO OPPORTUNITIES</text>
   </g>
 
   <!-- Headline: Name -->
@@ -59,39 +59,39 @@
 
   <!-- Subtitle -->
   <text x="425" y="142" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="15" font-weight="500" fill="#94A3B8" letter-spacing="0.2">
-    Informatics Graduate · Backend Software Engineer · Cloud Native Practitioner
+    Software Engineer · Backend &amp; Full-Stack Web · Cloud &amp; Linux Systems
   </text>
 
-  <!-- Tech Tags Row -->
-  <g id="tags" transform="translate(425, 185)">
-    <!-- Node.js / Express -->
-    <g transform="translate(-275, 0)">
-      <rect width="95" height="26" rx="6" fill="#161F2E" stroke="url(#pillBorder)" stroke-width="1"/>
-      <text x="47.5" y="17" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="11" font-weight="600" fill="#E2E8F0">Node.js · REST</text>
+  <!-- Tech Tags Row (Symmetrically centered: -341 to +341) -->
+  <g id="tags" transform="translate(425, 184)">
+    <!-- PHP / Laravel -->
+    <g transform="translate(-341, 0)">
+      <rect width="108" height="26" rx="6" fill="#161F2E" stroke="url(#pillBorder)" stroke-width="1"/>
+      <text x="54" y="17" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="11" font-weight="600" fill="#E2E8F0">PHP · Laravel</text>
     </g>
 
-    <!-- Laravel / PHP -->
-    <g transform="translate(-170, 0)">
-      <rect width="102" height="26" rx="6" fill="#161F2E" stroke="url(#pillBorder)" stroke-width="1"/>
-      <text x="51" y="17" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="11" font-weight="600" fill="#E2E8F0">PHP · Laravel</text>
+    <!-- Node.js / REST -->
+    <g transform="translate(-223, 0)">
+      <rect width="112" height="26" rx="6" fill="#161F2E" stroke="url(#pillBorder)" stroke-width="1"/>
+      <text x="56" y="17" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="11" font-weight="600" fill="#E2E8F0">Node.js · REST</text>
     </g>
 
-    <!-- Google Cloud Platform -->
-    <g transform="translate(-58, 0)">
-      <rect width="116" height="26" rx="6" fill="#161F2E" stroke="url(#pillBorder)" stroke-width="1"/>
-      <text x="58" y="17" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="11" font-weight="600" fill="#E2E8F0">Google Cloud (GCP)</text>
+    <!-- PostgreSQL / Redis -->
+    <g transform="translate(-101, 0)">
+      <rect width="134" height="26" rx="6" fill="#161F2E" stroke="url(#pillBorder)" stroke-width="1"/>
+      <text x="67" y="17" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="11" font-weight="600" fill="#E2E8F0">PostgreSQL · Redis</text>
     </g>
 
-    <!-- Docker Containers -->
-    <g transform="translate(68, 0)">
-      <rect width="84" height="26" rx="6" fill="#161F2E" stroke="url(#pillBorder)" stroke-width="1"/>
-      <text x="42" y="17" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="11" font-weight="600" fill="#E2E8F0">Docker</text>
+    <!-- Docker / Nginx / Linux -->
+    <g transform="translate(43, 0)">
+      <rect width="146" height="26" rx="6" fill="#161F2E" stroke="url(#pillBorder)" stroke-width="1"/>
+      <text x="73" y="17" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="11" font-weight="600" fill="#E2E8F0">Docker · Nginx · Linux</text>
     </g>
 
-    <!-- Relational Databases -->
-    <g transform="translate(162, 0)">
-      <rect width="113" height="26" rx="6" fill="#161F2E" stroke="url(#pillBorder)" stroke-width="1"/>
-      <text x="56.5" y="17" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="11" font-weight="600" fill="#E2E8F0">PostgreSQL · MySQL</text>
+    <!-- Google Cloud / Vue 3 -->
+    <g transform="translate(199, 0)">
+      <rect width="142" height="26" rx="6" fill="#161F2E" stroke="url(#pillBorder)" stroke-width="1"/>
+      <text x="71" y="17" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="11" font-weight="600" fill="#E2E8F0">Google Cloud · Vue 3</text>
     </g>
   </g>
 </svg>
