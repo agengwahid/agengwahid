@@ -1,87 +1,77 @@
-<div align="center">
+<p align="center">
   <img src="assets/banner.svg" width="100%" alt="Muhammad Ageng Zayem Wahid" />
+</p>
 
-  <br/><br/>
+<p align="center">
+  <a href="https://ageng-portofolio-v2.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portofolio-111827?style=for-the-badge&logo=vercel&logoColor=10B981" alt="Portofolio" /></a>
+  <a href="https://linkedin.com/in/ageng14" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
+  <a href="mailto:agngwahid123@gmail.com"><img src="https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+  <a href="https://ageng-portofolio-v2.vercel.app/cv-id.pdf" target="_blank"><img src="https://img.shields.io/badge/CV-111827?style=for-the-badge&logo=googledrive&logoColor=34D399" alt="CV" /></a>
+  <a href="https://instagram.com/__wahid14" target="_blank"><img src="https://img.shields.io/badge/Instagram-111827?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" /></a>
+  <br/>
+  <a href="https://hits.sh/github.com/agengwahid/"><img src="https://hits.sh/github.com/agengwahid.svg?style=flat-square&label=Kunjungan&color=10B981&labelColor=18181B" alt="Kunjungan Profil" /></a>
+  <img src="https://img.shields.io/badge/Lokasi-Bengkulu_%7C_Yogyakarta-18181B?style=flat-square" alt="Lokasi" />
+  <img src="https://img.shields.io/badge/Pendidikan-S.Kom_(IPK_3.91%2F4.00)-18181B?style=flat-square" alt="Pendidikan" />
+</p>
 
-  <p align="center">
-    <a href="https://ageng-portofolio-v2.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=10B981" alt="Portfolio" /></a>
-    <a href="https://linkedin.com/in/ageng14" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
-    <a href="mailto:agngwahid123@gmail.com"><img src="https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
-    <a href="https://ageng-portofolio-v2.vercel.app/cv-en.pdf" target="_blank"><img src="https://img.shields.io/badge/Resume-111827?style=for-the-badge&logo=googledrive&logoColor=34D399" alt="Resume" /></a>
-    <a href="https://instagram.com/__wahid14" target="_blank"><img src="https://img.shields.io/badge/Instagram-111827?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" /></a>
-  </p>
-
-  <p align="center">
-    <a href="https://hits.sh/github.com/agengwahid/"><img src="https://hits.sh/github.com/agengwahid.svg?style=flat-square&label=Views&color=10B981&labelColor=18181B" alt="Profile Views" /></a>
-    <img src="https://img.shields.io/badge/Location-Bengkulu_%7C_Yogyakarta%2C_ID-18181B?style=flat-square" alt="Location" />
-    <img src="https://img.shields.io/badge/Education-S.Kom_(GPA_3.91%2F4.00)-18181B?style=flat-square" alt="Education" />
-  </p>
-</div>
-
----
-
-### About
+## Tentang Saya
 
 <p align="justify">
-  I am a backend and web developer based in Indonesia (Bengkulu and Yogyakarta). I completed my Bachelor of Informatics (S.Kom) at Universitas Ahmad Dahlan in 3.5 years with a GPA of 3.91/4.00, and graduated from the Bangkit Academy 2024 Cloud Computing cohort.
+  Saya adalah pengembang backend dan web yang berbasis di Indonesia (Bengkulu dan Yogyakarta). Saya lulus dari program S1 Informatika Universitas Ahmad Dahlan dalam 3,5 tahun dengan IPK 3,91/4,00, serta merupakan lulusan Bangkit Academy 2024 jalur Cloud Computing.
 </p>
 
 <p align="justify">
-  I am currently a Software Engineer Intern at PT Selamat Jaya Persada, where I work with the team on internal web applications using Laravel, PostgreSQL, Docker, and Redis, help maintain the company website, and handle basic Linux and Nginx server administration. Previously, I worked as a freelance programming mentor and spent two years as a Teaching Assistant at the UAD Informatics Laboratory.
+  Saat ini saya menjalani magang sebagai Software Engineer Intern di PT Selamat Jaya Persada. Bersama tim, saya ikut mengembangkan aplikasi web internal menggunakan Laravel, PostgreSQL, Docker, dan Redis, membantu pengelolaan situs profil perusahaan, serta menangani administrasi dasar server Linux dan Nginx. Sebelumnya, saya menjadi mentor pemrograman lepas dan asisten praktikum Laboratorium Informatika UAD selama dua tahun.
 </p>
 
 <table align="center">
   <thead>
     <tr>
-      <th width="215" align="center">Current Role</th>
-      <th width="215" align="center">Education</th>
-      <th width="215" align="center">Training</th>
-      <th width="215" align="center">Availability</th>
+      <th width="215" align="center">Peran Saat Ini</th>
+      <th width="215" align="center">Pendidikan</th>
+      <th width="215" align="center">Pelatihan</th>
+      <th width="215" align="center">Ketersediaan</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td align="center">Software Engineer Intern<br/><sub>PT Selamat Jaya Persada</sub></td>
-      <td align="center">S1 Informatika (3.91/4.00)<br/><sub>Universitas Ahmad Dahlan</sub></td>
-      <td align="center">Bangkit Academy 2024<br/><sub>Cloud Computing Cohort</sub></td>
-      <td align="center">Bengkulu / Yogyakarta<br/><sub>Open to Full-Time &amp; Remote</sub></td>
+      <td align="center">S1 Informatika (IPK 3,91)<br/><sub>Universitas Ahmad Dahlan</sub></td>
+      <td align="center">Bangkit Academy 2024<br/><sub>Jalur Cloud Computing</sub></td>
+      <td align="center">Bengkulu / Yogyakarta<br/><sub>Full-Time &amp; Remote</sub></td>
     </tr>
   </tbody>
 </table>
 
----
-
-### Experience
+## Pengalaman
 
 <p align="justify">
-  <b>Software Engineer Intern — PT Selamat Jaya Persada</b> (Sep 2026 – Present, Bengkulu · Onsite)<br/>
-  Collaborating with the team to build and maintain internal web systems, including the General Affairs &amp; Asset Management System (GAIS) using Laravel, PostgreSQL, Docker, and Redis. Also maintaining the Dockerized WordPress company profile website while contributing to its migration to Laravel, alongside Linux server and Nginx configuration.
+  <b>Software Engineer Intern, PT Selamat Jaya Persada</b> (Sep 2026 - Sekarang, Bengkulu · Onsite)<br/>
+  Berkolaborasi bersama tim dalam mengembangkan dan memelihara sistem web internal, termasuk General Affairs &amp; Asset Management System (GAIS) berbasis Laravel, PostgreSQL, Docker, dan Redis. Ikut mengelola situs profil perusahaan berbasis WordPress custom theme di dalam Docker sekaligus menyiapkan migrasi bertahap ke Laravel, serta mengurus konfigurasi server Linux dan Nginx.
 </p>
 
 <p align="justify">
-  <b>Programming Mentor (Freelance) — Global Solusi Edukasi</b> (Jul 2026 – Sep 2026, Yogyakarta · Onsite)<br/>
-  Taught and guided students in basic programming concepts, logical problem solving, and introductory web technology.
+  <b>Mentor Pemrograman (Freelance), Global Solusi Edukasi</b> (Jul 2026 - Sep 2026, Yogyakarta · Onsite)<br/>
+  Mengajar dan membimbing siswa dalam dasar pemrograman, logika pemecahan masalah, serta pengenalan teknologi web.
 </p>
 
 <p align="justify">
-  <b>Teaching Assistant — Informatics Laboratory, Universitas Ahmad Dahlan</b> (2023 – 2025, Yogyakarta)<br/>
-  Assisted lab sessions, supported students during practical exercises, and graded weekly assignments for Intro to Programming, Programming Algorithms, Informatics Logic, and Operating Systems.
+  <b>Asisten Praktikum, Laboratorium Informatika Universitas Ahmad Dahlan</b> (2023 - 2025, Yogyakarta)<br/>
+  Membantu pelaksanaan sesi praktikum, mendampingi mahasiswa saat latihan pemrograman, dan menilai tugas mingguan pada mata kuliah Dasar Pemrograman, Algoritma Pemrograman, Logika Informatika, serta Sistem Operasi.
 </p>
 
 <p align="justify">
-  <b>Cloud Computing Cohort — Bangkit Academy</b> (2024, Remote)<br/>
-  Completed the MSIB Cloud Computing track focused on Google Cloud Platform, Node.js, and RESTful APIs, and worked with a capstone team to build the backend for DermaScan.
+  <b>Cloud Computing Cohort, Bangkit Academy</b> (2024, Remote)<br/>
+  Mengikuti program MSIB jalur Cloud Computing dengan fokus pada Google Cloud Platform, Node.js, dan RESTful API, serta bekerja dalam tim capstone untuk membangun backend aplikasi DermaScan.
 </p>
 
----
-
-### Tech Stack
+## Teknologi
 
 <table align="center">
   <thead>
     <tr>
-      <th width="210" align="left">Category</th>
-      <th width="650" align="left">Technologies</th>
+      <th width="210" align="left">Kategori</th>
+      <th width="650" align="left">Teknologi</th>
     </tr>
   </thead>
   <tbody>
@@ -90,7 +80,7 @@
       <td align="left"><code>PHP</code> <code>Laravel</code> <code>Node.js</code> <code>Express.js</code> <code>Inertia.js</code> <code>WordPress</code> <code>REST API</code> <code>Pest PHP</code></td>
     </tr>
     <tr>
-      <td align="left">Databases &amp; Cache</td>
+      <td align="left">Basis Data &amp; Cache</td>
       <td align="left"><code>PostgreSQL</code> <code>MySQL</code> <code>Redis</code> <code>SQLite</code> <code>Firestore</code></td>
     </tr>
     <tr>
@@ -98,106 +88,98 @@
       <td align="left"><code>Linux</code> <code>Docker</code> <code>Nginx</code> <code>Google Cloud (GCP)</code> <code>Bash</code> <code>Git</code></td>
     </tr>
     <tr>
-      <td align="left">Languages &amp; Frontend</td>
+      <td align="left">Bahasa &amp; Frontend</td>
       <td align="left"><code>JavaScript</code> <code>TypeScript</code> <code>Vue 3</code> <code>Blade</code> <code>Next.js</code> <code>React</code> <code>Tailwind CSS</code> <code>C++</code></td>
     </tr>
   </tbody>
 </table>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express,js,ts,vue,nextjs,tailwind,postgres,mysql,redis,docker,nginx,gcp,linux,bash,git,wordpress,postman&perline=10" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express,js,ts,vue,nextjs,tailwind,postgres,mysql,redis,docker,nginx,gcp,linux,bash,git,wordpress,postman&perline=10" alt="Ikon Teknologi" />
 </p>
 
----
-
-### Projects
+## Proyek
 
 <table align="center">
   <thead>
     <tr>
-      <th width="195" align="left">Project</th>
-      <th width="210" align="left">Stack</th>
-      <th width="345" align="left">Description</th>
-      <th width="110" align="center">Links</th>
+      <th width="195" align="left">Proyek</th>
+      <th width="210" align="left">Teknologi</th>
+      <th width="345" align="left">Ringkasan</th>
+      <th width="110" align="center">Tautan</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td align="left">FinTrack<br/><sub>Solo · 2026</sub></td>
+      <td align="left">FinTrack<br/><sub>Mandiri · 2026</sub></td>
       <td align="left"><code>Laravel 11</code> <code>PostgreSQL</code> <code>Vue 3</code> <code>Inertia.js</code> <code>Pest PHP</code></td>
-      <td align="left">Personal finance PWA with Google OAuth, monthly budgeting, and two-way Google Sheets sync.</td>
-      <td align="center"><a href="https://fintrack.nilaismkn1lebong.my.id/">Live</a> · <a href="https://github.com/agengwahid/gengs-fintrack">Code</a></td>
+      <td align="left">Aplikasi pencatat keuangan pribadi (PWA) dengan login Google OAuth, anggaran bulanan, dan sinkronisasi dua arah ke Google Sheets.</td>
+      <td align="center"><a href="https://fintrack.nilaismkn1lebong.my.id/">Demo</a> · <a href="https://github.com/agengwahid/gengs-fintrack">Kode</a></td>
     </tr>
     <tr>
-      <td align="left">PDF Studio<br/><sub>Solo · 2026</sub></td>
+      <td align="left">PDF Studio<br/><sub>Mandiri · 2026</sub></td>
       <td align="left"><code>Laravel 13</code> <code>PostgreSQL</code> <code>Vue 3</code> <code>Ghostscript</code> <code>LibreOffice</code></td>
-      <td align="left">Local offline PDF utility for merging, compressing, splitting, rotating pages, and converting Word files to PDF.</td>
-      <td align="center"><a href="https://github.com/agengwahid/pdf-app">Code</a></td>
+      <td align="left">Aplikasi utilitas PDF lokal/offline untuk menggabungkan, mengompres, memisahkan, memutar halaman, dan mengonversi Word ke PDF.</td>
+      <td align="center"><a href="https://github.com/agengwahid/pdf-app">Kode</a></td>
     </tr>
     <tr>
-      <td align="left">GAIS Asset System<br/><sub>Team · PT SJP · 2026</sub></td>
+      <td align="left">GAIS Asset System<br/><sub>Tim · PT SJP · 2026</sub></td>
       <td align="left"><code>Laravel</code> <code>PostgreSQL</code> <code>Docker</code> <code>Redis</code> <code>Nginx</code></td>
-      <td align="left">Internal asset management app for recording operational inventory, transfers, maintenance history, and QR labels.</td>
+      <td align="left">Sistem manajemen aset internal untuk pencatatan inventaris operasional, riwayat mutasi, pemeliharaan, dan label QR Code.</td>
       <td align="center"><sub>Internal</sub></td>
     </tr>
     <tr>
-      <td align="left">Senopati Residence<br/><sub>Solo · 2026</sub></td>
+      <td align="left">Senopati Residence<br/><sub>Mandiri · 2026</sub></td>
       <td align="left"><code>Laravel 12</code> <code>Blade</code> <code>Tailwind CSS</code> <code>Vite</code></td>
-      <td align="left">Boarding house profile and management site with a rent estimator, WhatsApp survey booking, and admin panel.</td>
-      <td align="center"><a href="https://github.com/agengwahid/kost-management-system">Code</a></td>
+      <td align="left">Web profil dan pengelolaan kost dengan kalkulator estimasi sewa, jadwal survey via WhatsApp, serta panel admin.</td>
+      <td align="center"><a href="https://github.com/agengwahid/kost-management-system">Kode</a></td>
     </tr>
     <tr>
-      <td align="left">SMKN 1 Lebong Grades<br/><sub>Solo · 2026</sub></td>
+      <td align="left">Sistem Nilai SMKN 1 Lebong<br/><sub>Mandiri · 2026</sub></td>
       <td align="left"><code>Laravel</code> <code>Blade</code> <code>MySQL</code> <code>Tailwind CSS</code></td>
-      <td align="left">Web-based student grade management system with role authentication, grade input, and monitoring dashboard.</td>
-      <td align="center"><a href="https://github.com/agengwahid/sistem-nilai-smkn1-lebong">Code</a></td>
+      <td align="left">Sistem pengelolaan nilai siswa berbasis web dengan autentikasi hak akses, input nilai, dan dashboard pemantauan.</td>
+      <td align="center"><a href="https://github.com/agengwahid/sistem-nilai-smkn1-lebong">Kode</a></td>
     </tr>
     <tr>
-      <td align="left">DermaScan<br/><sub>Team · Bangkit · 2024</sub></td>
+      <td align="left">DermaScan<br/><sub>Tim · Bangkit · 2024</sub></td>
       <td align="left"><code>Node.js</code> <code>Express</code> <code>GCP</code> <code>Firestore</code></td>
-      <td align="left">Backend REST API built with the Bangkit capstone team to connect a skin condition ML model with a mobile app.</td>
+      <td align="left">Backend REST API yang dikembangkan bersama tim capstone Bangkit untuk menghubungkan model deteksi kulit dengan aplikasi mobile.</td>
       <td align="center"><sub>Capstone</sub></td>
     </tr>
     <tr>
-      <td align="left">Portfolio v2<br/><sub>Solo · 2026</sub></td>
+      <td align="left">Portofolio v2<br/><sub>Mandiri · 2026</sub></td>
       <td align="left"><code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Vercel</code></td>
-      <td align="left">Bilingual (ID/EN) personal portfolio showcasing projects, work history, resume downloads, and certificates.</td>
-      <td align="center"><a href="https://ageng-portofolio-v2.vercel.app/">Live</a> · <a href="https://github.com/agengwahid/ageng-portofolio-v2">Code</a></td>
+      <td align="left">Situs portofolio pribadi dwibahasa (ID/EN) yang memuat daftar proyek, pengalaman, unduhan CV, dan sertifikat.</td>
+      <td align="center"><a href="https://ageng-portofolio-v2.vercel.app/">Demo</a> · <a href="https://github.com/agengwahid/ageng-portofolio-v2">Kode</a></td>
     </tr>
   </tbody>
 </table>
 
----
-
-### GitHub Activity
+## Aktivitas GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=agengwahid&show_icons=true&hide_border=true&bg_color=0d1117&title_color=10b981&icon_color=10b981&text_color=94a3b8" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=agengwahid&show_icons=true&hide_border=true&bg_color=0d1117&title_color=10b981&icon_color=10b981&text_color=94a3b8" alt="Statistik GitHub" />
   &nbsp;
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=agengwahid&layout=compact&hide_border=true&bg_color=0d1117&title_color=10b981&text_color=94a3b8" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=agengwahid&layout=compact&hide_border=true&bg_color=0d1117&title_color=10b981&text_color=94a3b8" alt="Bahasa Terbanyak" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=agengwahid&hide_border=true&background=0D1117&stroke=10B981&ring=10B981&fire=10B981&currStreakLabel=10B981&sideNums=E2E8F0&sideLabels=94A3B8&currStreakNum=F8FAFC" alt="GitHub Streak" />
 </p>
 
----
+## Sertifikasi
 
-### Certifications
+- Bangkit Academy 2024: Cloud Computing Graduate, Google / GoTo / Traveloka (Jan 2025)
+- Menjadi Google Cloud Engineer, Dicoding Indonesia (Nov 2024)
+- Belajar Membuat Aplikasi Back-End untuk Pemula dengan Google Cloud, Dicoding Indonesia (Nov 2024)
+- Belajar Penerapan Machine Learning dengan Google Cloud, Dicoding Indonesia (Des 2024)
+- Lulusan Tepat Waktu S1 Informatika (IPK 3,91/4,00), Universitas Ahmad Dahlan (Mei 2026)
+- Daftar sertifikat lainnya tersedia di [portofolio](https://ageng-portofolio-v2.vercel.app/)
 
-- Bangkit Academy 2024: Cloud Computing Graduate — Google, GoTo, Traveloka (Jan 2025)
-- Menjadi Google Cloud Engineer — Dicoding Indonesia (Nov 2024)
-- Belajar Membuat Aplikasi Back-End untuk Pemula dengan Google Cloud — Dicoding Indonesia (Nov 2024)
-- Belajar Penerapan Machine Learning dengan Google Cloud — Dicoding Indonesia (Dec 2024)
-- Lulusan Tepat Waktu, S1 Informatika (GPA 3.91/4.00) — Universitas Ahmad Dahlan (May 2026)
-- More certificates available on my [portfolio](https://ageng-portofolio-v2.vercel.app/)
-
----
-
-### Contact
+## Kontak
 
 <p align="justify">
-  I am open to full-time or remote opportunities in backend and web development, as well as technical collaborations. Feel free to reach out via email or LinkedIn.
+  Terbuka untuk peluang kerja full-time atau remote di bidang pengembangan backend dan web, serta kolaborasi teknis. Silakan hubungi saya melalui email atau LinkedIn.
 </p>
 
 <p align="center">
